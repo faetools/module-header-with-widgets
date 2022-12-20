@@ -2,31 +2,17 @@
 $header-background: #151515;
 $header-text: contrast($header-background);
 
-p {
-	margin: 0 0 28px;
-	padding: 0;
-}
 
-*,
-*:before,
-*:after {
-	box-sizing: inherit;
-}
+// p {
+// 	margin: 0 0 28px;
+// 	padding: 0;
+// }
 
-article,
-aside,
-details,
-figcaption,
-figure,
-footer,
-header,
-main,
-menu,
-nav,
-section,
-summary {
-	display: block;
-}
+// *,
+// *:before,
+// *:after {
+// 	box-sizing: inherit;
+// }
 
 // centers the header content
 .wrap {
