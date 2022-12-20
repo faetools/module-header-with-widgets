@@ -1,0 +1,29 @@
+a.button.small,
+button.small,
+input[type="button"].small,
+input[type="reset"].small,
+input[type="submit"].small {
+	padding: 12px 20px;
+}
+
+$link-color: #009946;
+$button-color: #0e763c;
+
+button,
+a.button {
+	background-color: $button-color;
+	display: inline-block;
+	border: 0;
+	border-radius: 4px;
+	color: #fff;
+	cursor: pointer;
+	font-family: 'Roboto', sans-serif;
+	font-size: 1.4rem;
+	font-weight: 700;
+	line-height: 1;
+	padding: 20px 25px;
+	text-decoration: none;
+	text-transform: uppercase;
+	white-space: normal;
+	width: auto;
+}

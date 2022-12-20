@@ -1,0 +1,6 @@
+title: Authentic German Learning
+module:
+  imports:
+    - path: github.com/faetools/module-header-with-widgets
+build:
+  writeStats: true

@@ -1,0 +1,41 @@
+{
+  "htmlElements": {
+    "tags": [
+      "a",
+      "article",
+      "body",
+      "div",
+      "h1",
+      "head",
+      "header",
+      "html",
+      "link",
+      "meta",
+      "p",
+      "script",
+      "section",
+      "span",
+      "strong",
+      "title"
+    ],
+    "classes": [
+      "button",
+      "header-widget-area",
+      "site-header",
+      "site-title",
+      "small",
+      "tagline",
+      "textwidget",
+      "title",
+      "title-area",
+      "widget",
+      "widget-area",
+      "widget-wrap",
+      "widget_text",
+      "wrap"
+    ],
+    "ids": [
+      "text-6"
+    ]
+  }
+}
