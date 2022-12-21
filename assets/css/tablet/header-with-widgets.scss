@@ -1,13 +1,9 @@
 .site-header {
-	min-height: unquote("min(30vh, 248px)");
-	max-height: 248px;
-
 	.widget-area {
 		.tagline {
-			margin-right: 15px;
+			// in the same line as the button but leave some space
 			display: inline;
+			padding-right: 5px;
 		}
 	}
-
-	background-color: blue;
 }

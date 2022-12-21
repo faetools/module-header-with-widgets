@@ -1,17 +1,17 @@
-$link-color: #009946;
 $button-color: #0e763c;
+$button-color-hover: #009946;
 
 button,
 a.button {
 	display: inline-block;
-	font-family: 'Roboto', sans-serif;
 
 	// color
 	background-color: $button-color;
 	color: #fff;
 
 	&:hover {
-		background-color: #009946;
+		// a bit lighter
+		background-color: $button-color-hover;
 		color: #fff;
 	}
 
@@ -20,7 +20,8 @@ a.button {
 	border-radius: 4px;
 	cursor: pointer;
 	text-decoration: none;
-	line-height: 1;text-transform: uppercase;
+	line-height: 1;
+	text-transform: uppercase;
 	white-space: nowrap;
 
 	// size

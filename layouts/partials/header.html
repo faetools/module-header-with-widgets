@@ -2,12 +2,12 @@
 <header class="site-header">
 	<div>
 		<div class="title-area">
-			<p class="site-title">
+			<p class="title">
 				<a href="{{ .Home.RelPermalink }}">{{ .Title }}</a>
 			</p>
-			{{/*  {{ with .Params.description }}  */}}
-			<p class="site-description">Verbesser dein Deutsch. Verbesser dein Leben.</p>
-			{{/*  {{ end }}  */}}
+			{{/* {{ with .Params.description }} */}}
+			<p class="description">Verbesser dein Deutsch. Verbesser dein Leben.</p>
+			{{/* {{ end }} */}}
 		</div>
 
 		{{/* TODO determine which widget via a menu */}}
@@ -17,9 +17,13 @@
 					<div class="textwidget">
 						<p>
 							{{/* TODO translate "Bekomme eine kostenlose Beratung, um dein Deutsch zu verbessern." */}}
-							<span class="tagline"><strong>Get a free consultation to improve your German.</strong></span>
+							<span class="tagline">
+								<strong>Get a free consultation to improve your German.</strong>
+							</span>
 							{{/* TODO - relref - translate: "Kontaktiere mich" */}}
-							<a class="button small" href="https://www.authenticgermanlearning.com/contact/?lang=en&amp;utm_medium=website_main&amp;utm_source=header_right_main&amp;utm_campaign=about&amp;utm_content=en">Contact Me</a>
+							<a
+								class="button small"
+								href="/contact/">Contact Me</a>
 						</p>
 					</div>
 				</div>

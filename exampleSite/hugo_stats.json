@@ -20,9 +20,8 @@
     ],
     "classes": [
       "button",
-      "site-description",
+      "description",
       "site-header",
-      "site-title",
       "small",
       "tagline",
       "textwidget",

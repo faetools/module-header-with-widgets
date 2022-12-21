@@ -2,37 +2,15 @@
 $header-background: #151515;
 $header-text: contrast($header-background);
 
-
-.site-header:after,
-.widget:after,
-.wrap:after {
-	clear: both;
-	content: " ";
-	display: table;
-}
-
-.widget p:last-child,
-.widget ul>li:last-of-type,
-.widget ul:last-of-type,
-.widget-area .widget:last-of-type {
-	margin-bottom: 0;
-}
-
 .site-header {
+	// color and style
 	background-color: $header-background;
 	color: $header-text;
+	line-height: 1.625;
 
-	display: flex;
-	justify-content: center;
-	align-items: center;
-
-	// wrap
-	&>div {
-		padding: 10px;
-	}
-
-	// height: 35vh;
-	// max-height: 248px;
+	// center things
+	text-align: center;
+	display: grid;
 
 	a {
 
@@ -44,41 +22,34 @@ $header-text: contrast($header-background);
 		}
 	}
 
+	&>div {
+		// center the wrapper
+		margin: auto;
 
-
-	.title-area,
-	.widget-area {
-		// all screens
-		// padding: 16px 0;
-
-		// @media only screen and (max-width: 1300px)
-		text-align: center;
-		width: 100%; // TODO needed or maybe move to wider screens?
+		// don't touch the edge
+		padding: 10px;
 	}
 
-	.site-title {
-		font-size: 4rem;
-		font-weight: 900;
-		line-height: 1.2;
-		margin: 0;
+	.title-area {
+		.title {
+			// make it big
+			font-size: 4rem;
+			font-weight: 900;
+			line-height: 1.2;
+			margin: 0;
+		}
+
+		.description {
+			// normal size
+			font-size: 1.8rem;
+			margin: 0;
+		}
 	}
 
 	.widget-area {
-		overflow: hidden;
-
 		.tagline {
+			// button separately
 			display: block;
-			margin-right: 0 // TODO probably not needed
-		}
-
-		.widget {
-			margin-bottom: 40px;
-			word-wrap: break-word;
-		}
-
-		.widget_text {
-			margin-top: 22px;
 		}
 	}
-
 }
