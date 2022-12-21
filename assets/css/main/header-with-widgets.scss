@@ -35,7 +35,8 @@ $header-text: contrast($header-background);
 	}
 
 	.title-area {
-		.title {
+
+		.site-title {
 			// make it big
 			font-size: 4rem;
 			font-weight: 900;
@@ -43,7 +44,7 @@ $header-text: contrast($header-background);
 			margin: 0;
 		}
 
-		.description {
+		.site-description {
 			// normal size
 			font-size: 1.8rem;
 			margin: 0;

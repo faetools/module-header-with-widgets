@@ -2,30 +2,27 @@
 <header class="site-header">
 	<div>
 		<div class="title-area">
-			<p class="title">
+			<p class="site-title">
 				<a href="{{ .Home.RelPermalink }}">{{ .Title }}</a>
 			</p>
 			{{ with .Params.description }}
-			<p class="description">{{ . }}</p>
+			<p class="site-description">{{ . }}</p>
 			{{ end }}
 		</div>
 
 		{{ with .Menus.header }}
 		<div class="widget-area">
 			{{ range . }}
-			<section class="widget widget_text">
-				<div class="widget-wrap">
-					<div class="textwidget">
-						<p>
-							{{ with .Pre }}
-							<span class="tagline">
-								<strong>{{ . }}</strong>
-							</span>
-							{{ end }}
-							<a class="button small" href="{{ .URL }}">{{ .Name }}</a>
-						</p>
-					</div>
-				</div>
+			<section class="widget
+				{{ if .Pre }}textwidget{{ end }}">
+				<p>
+					{{ with .Pre }}
+					<span class="tagline">
+						<strong>{{ . }}</strong>
+					</span>
+					{{ end }}
+					<a class="button small" href="{{ .URL }}">{{ .Name }}</a>
+				</p>
 			</section>
 			{{ end }}
 		</div>
