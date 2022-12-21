@@ -1,4 +1,7 @@
 .site-header {
+	min-height: unquote("min(30vh, 248px)");
+	max-height: 248px;
+
 	.widget-area {
 		.tagline {
 			margin-right: 15px;

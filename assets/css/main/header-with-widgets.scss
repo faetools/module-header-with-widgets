@@ -26,7 +26,13 @@ $header-text: contrast($header-background);
 	justify-content: center;
 	align-items: center;
 
+	// wrap
 	&>div {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		flex-wrap: wrap;
+
 		//mostly for desktops
 		max-width: 1280px;
 

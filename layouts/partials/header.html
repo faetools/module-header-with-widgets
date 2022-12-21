@@ -1,14 +1,13 @@
 {{ with .Site }}
 <header class="site-header">
-	{{/* TODO try without wrap */}}
 	<div>
 		<div class="title-area">
 			<p class="site-title">
 				<a href="{{ .Home.RelPermalink }}">{{ .Title }}</a>
 			</p>
-			{{ with .Params.description }}
+			{{/*  {{ with .Params.description }}  */}}
 			<p class="site-description">Verbesser dein Deutsch. Verbesser dein Leben.</p>
-			{{ end }}
+			{{/*  {{ end }}  */}}
 		</div>
 
 		{{/* TODO determine which widget via a menu */}}
