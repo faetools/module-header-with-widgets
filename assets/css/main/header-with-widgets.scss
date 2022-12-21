@@ -1,0 +1,37 @@
+// theme, for now hardcoded
+$header-background: #151515;
+$header-text: contrast($header-background);
+
+.site-header {
+	background-color: $header-background;
+	color: $header-text;
+
+	a {
+
+		&,
+		&:focus,
+		&:hover {
+			color: $header-text;
+			text-decoration: none;
+		}
+	}
+
+	.title-area,
+	.widget-area {
+		// all screens
+		padding: 16px 0;
+
+		// @media only screen and (max-width: 1300px)
+		text-align: center;
+		width: 100%; // TODO needed or maybe move to wider screens?
+	}
+
+	.widget-area {
+		overflow: hidden;
+	}
+
+	.header-widget-area .tagline {
+		display: block;
+		margin-right: 0 // TODO probably not needed
+	}
+}
