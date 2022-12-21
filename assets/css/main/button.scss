@@ -1,3 +1,5 @@
+// TODO consider moving this to its own module
+
 $button-color: #0e763c;
 $button-color-hover: #009946;
 
@@ -16,12 +18,10 @@ a.button {
 	}
 
 	// should feel like a button
-	border: 0;
 	border-radius: 4px;
 	cursor: pointer;
 	text-decoration: none;
 	line-height: 1;
-	text-transform: uppercase;
 	white-space: nowrap;
 
 	// size

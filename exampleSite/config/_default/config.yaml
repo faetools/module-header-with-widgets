@@ -1,6 +1,11 @@
-title: Authentic German Learning
+title: My Very Very Long Site Title
 module:
   imports:
     - path: github.com/faetools/module-header-with-widgets
 build:
   writeStats: true
+languages:
+  en:
+    description: My site description which is not the shortest description out there.
+  de:
+    title: Meine Seite

@@ -20,6 +20,10 @@ $header-text: contrast($header-background);
 			color: $header-text;
 			text-decoration: none;
 		}
+
+		&.button {
+			text-transform: uppercase;
+		}
 	}
 
 	&>div {

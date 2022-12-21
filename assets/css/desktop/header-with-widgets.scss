@@ -1,3 +1,5 @@
+$distance-from-edge: 10px;
+
 .site-header {
 
 	// wrap
@@ -16,7 +18,7 @@
 
 	.title-area {
 		// leave some space to make a big header
-		margin: 60px 0 60px 10px;
+		margin: 60px 0 60px $distance-from-edge;
 
 		// don't center text anymore
 		text-align: start;
@@ -25,19 +27,17 @@
 		width: 430px;
 	}
 
-	.textwidget>p {
-		display: flex;
-		align-items: center;
-		justify-content: flex-end;
-	}
-
 	.widget-area {
 		// don't bump against the edge
-		padding-right: 10px;
+		padding-right: $distance-from-edge;
 
+		// don't center text anymore
 		text-align: right;
-		// width: 820px;
-	}
 
-	background-color: red;
+		.textwidget>p {
+			// align neatly with the button
+			display: flex;
+			align-items: center;
+		}
+	}
 }

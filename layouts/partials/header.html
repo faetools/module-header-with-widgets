@@ -5,30 +5,31 @@
 			<p class="title">
 				<a href="{{ .Home.RelPermalink }}">{{ .Title }}</a>
 			</p>
-			{{/* {{ with .Params.description }} */}}
-			<p class="description">Verbesser dein Deutsch. Verbesser dein Leben.</p>
-			{{/* {{ end }} */}}
+			{{ with .Params.description }}
+			<p class="description">{{ . }}</p>
+			{{ end }}
 		</div>
 
-		{{/* TODO determine which widget via a menu */}}
+		{{ with .Menus.header }}
 		<div class="widget-area">
+			{{ range . }}
 			<section class="widget widget_text">
 				<div class="widget-wrap">
 					<div class="textwidget">
 						<p>
-							{{/* TODO translate "Bekomme eine kostenlose Beratung, um dein Deutsch zu verbessern." */}}
+							{{ with .Pre }}
 							<span class="tagline">
-								<strong>Get a free consultation to improve your German.</strong>
+								<strong>{{ . }}</strong>
 							</span>
-							{{/* TODO - relref - translate: "Kontaktiere mich" */}}
-							<a
-								class="button small"
-								href="/contact/">Contact Me</a>
+							{{ end }}
+							<a class="button small" href="{{ .URL }}">{{ .Name }}</a>
 						</p>
 					</div>
 				</div>
 			</section>
+			{{ end }}
 		</div>
+		{{ end }}
 	</div>
 </header>
 {{ end }}
