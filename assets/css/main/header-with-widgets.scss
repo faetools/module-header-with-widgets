@@ -28,10 +28,7 @@ $header-text: contrast($header-background);
 
 	// wrap
 	&>div {
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		flex-wrap: wrap;
+		padding: 10px;
 
 		//mostly for desktops
 		max-width: 1280px;
@@ -57,7 +54,7 @@ $header-text: contrast($header-background);
 	.title-area,
 	.widget-area {
 		// all screens
-		padding: 16px 0;
+		// padding: 16px 0;
 
 		// @media only screen and (max-width: 1300px)
 		text-align: center;
