@@ -29,11 +29,6 @@ $header-text: contrast($header-background);
 	// wrap
 	&>div {
 		padding: 10px;
-
-		//mostly for desktops
-		max-width: 1280px;
-
-		// padding: 60px 0;
 	}
 
 	// height: 35vh;
