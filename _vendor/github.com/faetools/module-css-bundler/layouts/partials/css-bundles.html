@@ -101,10 +101,10 @@
 <!-- Append all files in assets or respective folders for the medium. -->
 {{ range $medium := $media }}
 	{{ with resources.Match (printf "%s%s/**.{css,scss,sass}{,.tpl}" $top $medium) }}
-		{{  $collections.Add $medium . -}}
+		{{ $collections.Add $medium . -}}
 	{{ end }}
 	{{ with resources.Match (printf "%s%s/**.{css,scss,sass}{,.tpl}" $top2 $medium) }}
-		{{  $collections.Add $medium . -}}
+		{{ $collections.Add $medium . -}}
 	{{ end }}
 
 	{{ range $sc := $singleUseShortcodes }}
