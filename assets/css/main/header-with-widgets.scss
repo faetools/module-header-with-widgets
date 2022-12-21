@@ -2,6 +2,22 @@
 $header-background: #151515;
 $header-text: contrast($header-background);
 
+
+.site-header:after,
+.widget:after,
+.wrap:after {
+	clear: both;
+	content: " ";
+	display: table;
+}
+
+.widget p:last-child,
+.widget ul>li:last-of-type,
+.widget ul:last-of-type,
+.widget-area .widget:last-of-type {
+	margin-bottom: 0;
+}
+
 .site-header {
 	background-color: $header-background;
 	color: $header-text;
@@ -16,6 +32,14 @@ $header-text: contrast($header-background);
 		}
 	}
 
+	&>.wrap {
+		//centers the header content (mostly on desktops though)
+		margin: 0 auto;
+
+		max-width: 1280px;
+		padding: 60px 0;
+	}
+
 	.title-area,
 	.widget-area {
 		// all screens
@@ -26,12 +50,29 @@ $header-text: contrast($header-background);
 		width: 100%; // TODO needed or maybe move to wider screens?
 	}
 
-	.widget-area {
-		overflow: hidden;
+	.site-title {
+		font-size: 4rem;
+		font-weight: 900;
+		line-height: 1.2;
+		margin: 0;
 	}
 
-	.header-widget-area .tagline {
-		display: block;
-		margin-right: 0 // TODO probably not needed
+	.widget-area {
+		overflow: hidden;
+
+		.tagline {
+			display: block;
+			margin-right: 0 // TODO probably not needed
+		}
+
+		.widget {
+			margin-bottom: 40px;
+			word-wrap: break-word;
+		}
+
+		.widget_text {
+			margin-top: 22px;
+		}
 	}
+
 }
