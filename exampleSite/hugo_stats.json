@@ -20,7 +20,6 @@
     ],
     "classes": [
       "button",
-      "header-widget-area",
       "site-header",
       "site-title",
       "small",
@@ -31,11 +30,8 @@
       "widget",
       "widget-area",
       "widget-wrap",
-      "widget_text",
-      "wrap"
+      "widget_text"
     ],
-    "ids": [
-      "text-6"
-    ]
+    "ids": null
   }
 }

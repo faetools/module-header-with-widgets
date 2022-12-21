@@ -22,6 +22,20 @@ $header-text: contrast($header-background);
 	background-color: $header-background;
 	color: $header-text;
 
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	&>div {
+		//mostly for desktops
+		max-width: 1280px;
+
+		// padding: 60px 0;
+	}
+
+	// height: 35vh;
+	// max-height: 248px;
+
 	a {
 
 		&,
@@ -32,13 +46,7 @@ $header-text: contrast($header-background);
 		}
 	}
 
-	&>.wrap {
-		//centers the header content (mostly on desktops though)
-		margin: 0 auto;
 
-		max-width: 1280px;
-		padding: 60px 0;
-	}
 
 	.title-area,
 	.widget-area {
