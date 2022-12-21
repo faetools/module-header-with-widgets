@@ -11,14 +11,18 @@
 
 
 	.title-area {
-		float: left;
 		text-align: start;
 		width: 430px;
 		margin-left: 1vw;
 	}
 
+	.textwidget>p {
+		display: flex;
+		align-items: center;
+		justify-content: flex-end;
+	}
+
 	.widget-area {
-		float: right;
 		text-align: right;
 		// width: 820px;
 		width: fit-content;
