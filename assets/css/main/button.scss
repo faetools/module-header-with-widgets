@@ -22,7 +22,8 @@ a.button {
 	cursor: pointer;
 	text-decoration: none;
 	line-height: 1;
-	white-space: nowrap;
+	// this would break some buttons, e.g. convertkit modal
+	// white-space: nowrap;
 
 	// size
 	padding: 20px 25px;
