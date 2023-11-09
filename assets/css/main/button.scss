@@ -3,34 +3,37 @@
 $button-color: #0e763c;
 $button-color-hover: #009946;
 
-button,
-a.button {
-	display: inline-block;
+.site-header {
 
-	// color
-	background-color: $button-color;
-	color: #fff;
+	button,
+	a.button {
+		display: inline-block;
 
-	&:hover {
-		// a bit lighter
-		background-color: $button-color-hover;
+		// color
+		background-color: $button-color;
 		color: #fff;
-	}
 
-	// should feel like a button
-	border-radius: 4px;
-	cursor: pointer;
-	text-decoration: none;
-	line-height: 1;
-	// this would break some buttons, e.g. convertkit modal
-	// white-space: nowrap;
+		&:hover {
+			// a bit lighter
+			background-color: $button-color-hover;
+			color: #fff;
+		}
 
-	// size
-	padding: 20px 25px;
-	font-size: 1.4rem;
-	font-weight: 700;
+		// should feel like a button
+		border-radius: 4px;
+		cursor: pointer;
+		text-decoration: none;
+		line-height: 1;
+		// this would break some buttons, e.g. convertkit modal
+		// white-space: nowrap;
 
-	&.small {
-		padding: 12px 20px;
+		// size
+		padding: 20px 25px;
+		font-size: 1.4rem;
+		font-weight: 700;
+
+		&.small {
+			padding: 12px 20px;
+		}
 	}
 }
